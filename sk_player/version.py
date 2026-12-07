@@ -1,0 +1,10 @@
+"""Application metadata and constants for SK Player."""
+
+APP_NAME = "SK Player"
+APP_SLUG = "sk_player"
+APP_VERSION = "1.0.0"
+APP_ORG = "SK Player"
+APP_DOMAIN = "skplayer.local"
+APP_DESCRIPTION = "SK Player — Advanced Windows Desktop Media Player"
+APP_COPYRIGHT = "Copyright (c) 2026 SK Player"
+APP_ID = "SKPlayer.MediaPlayer.1"

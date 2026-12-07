@@ -1,0 +1,13 @@
+{
+  "_meta": {"code": "ta", "name": "Tamil", "native_name": "தமிழ்", "partial": true},
+  "app.title": "SK Player",
+  "nav.home": "முகப்பு",
+  "nav.library": "ஊடக நூலகம்",
+  "nav.videos": "வீடியோக்கள்",
+  "nav.music": "இசை",
+  "nav.playlists": "பட்டியல்கள்",
+  "nav.history": "வரலாறு",
+  "nav.favorites": "பிடித்தவை",
+  "nav.settings": "அமைப்புகள்",
+  "settings.partial_notice": "இந்த மொழி பகுதியளவு மட்டுமே மொழிபெயர்க்கப்பட்டுள்ளது. மீதமுள்ளவை ஆங்கிலத்தில் காட்டப்படும்."
+}

@@ -1,0 +1,22 @@
+# Python / Virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Build & Runtime Artifacts
+build/pyinstaller/work/
+build/pyinstaller/version_info.txt
+dist/
+third_party/
+tools/
+*.log
+*.db
+*.db-wal
+*.db-shm
+
+# Unrelated local setup files
+SKIApp_Setup.exe

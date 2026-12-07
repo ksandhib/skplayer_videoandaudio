@@ -1,0 +1,13 @@
+{
+  "_meta": {"code": "es", "name": "Spanish", "native_name": "Español", "partial": true},
+  "app.title": "SK Player",
+  "nav.home": "Inicio",
+  "nav.library": "Biblioteca",
+  "nav.videos": "Videos",
+  "nav.music": "Música",
+  "nav.playlists": "Listas de reproducción",
+  "nav.history": "Historial",
+  "nav.favorites": "Favoritos",
+  "nav.settings": "Configuración",
+  "settings.partial_notice": "Este idioma está traducido parcialmente. Los textos restantes se muestran en inglés."
+}

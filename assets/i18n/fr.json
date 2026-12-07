@@ -1,0 +1,13 @@
+{
+  "_meta": {"code": "fr", "name": "French", "native_name": "Français", "partial": true},
+  "app.title": "SK Player",
+  "nav.home": "Accueil",
+  "nav.library": "Médiathèque",
+  "nav.videos": "Vidéos",
+  "nav.music": "Musique",
+  "nav.playlists": "Listes de lecture",
+  "nav.history": "Historique",
+  "nav.favorites": "Favoris",
+  "nav.settings": "Paramètres",
+  "settings.partial_notice": "Cette langue est partiellement traduite. Les libellés manquants s'affichent en anglais."
+}

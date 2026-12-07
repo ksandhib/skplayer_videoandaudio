@@ -1,0 +1,13 @@
+{
+  "_meta": {"code": "de", "name": "German", "native_name": "Deutsch", "partial": true},
+  "app.title": "SK Player",
+  "nav.home": "Startseite",
+  "nav.library": "Mediathek",
+  "nav.videos": "Videos",
+  "nav.music": "Musik",
+  "nav.playlists": "Wiedergabelisten",
+  "nav.history": "Verlauf",
+  "nav.favorites": "Favoriten",
+  "nav.settings": "Einstellungen",
+  "settings.partial_notice": "Diese Sprache ist nur teilweise übersetzt. Fehlende Texte werden auf Englisch angezeigt."
+}

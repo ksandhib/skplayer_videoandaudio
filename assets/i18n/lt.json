@@ -1,0 +1,13 @@
+{
+  "_meta": {"code": "lt", "name": "Lithuanian", "native_name": "Lietuvių", "partial": true},
+  "app.title": "SK Player",
+  "nav.home": "Pradžia",
+  "nav.library": "Medijos biblioteka",
+  "nav.videos": "Vaizdo įrašai",
+  "nav.music": "Muzika",
+  "nav.playlists": "Grojaraščiai",
+  "nav.history": "Istorija",
+  "nav.favorites": "Mėgstamiausi",
+  "nav.settings": "Nustatymai",
+  "settings.partial_notice": "Ši kalba išversta iš dalies. Neišversti užrašai rodomi anglų kalba."
+}
